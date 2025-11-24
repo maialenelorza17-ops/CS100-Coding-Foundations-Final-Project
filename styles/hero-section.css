@@ -1,0 +1,89 @@
+.hero-section {
+    /* background: conic-gradient(to right, #404048, #1d1d22); */
+    background: radial-gradient(circle at 20% 0%, rgb(66,70,80) 1%, rgb(10,11,12) 100%);
+    margin:8px -8px;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    height: 570px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.negrita {
+    font-weight: 600;
+}
+
+/* left-column */
+
+.hero-section > .left-column > .text1 {
+    display: flex;
+    font-weight:100;
+    font-size: 2.5em;
+    text-align: left;
+    padding-top: 25px;
+    margin-left: 50px;
+}
+
+.hero-section > .left-column > .text2 {
+    display: flex;
+    font-weight:300;
+    font-size: 1.9em;
+    text-align: left;
+    margin-top: -20px;
+    margin-left: 50px;
+    color: rgb(151,152,157);
+}
+
+.hero-section > .left-column > .nav-links12 {
+    display: flex;
+    margin-top: 60px;
+}
+
+.hero-section > .left-column > .nav-links12 > .nav-link1 a {
+    background-color: rgb(75, 210, 121);
+    font-family: "Open Sans", sans-serif;
+    color: black;
+    font-weight: 400;
+    font-size: 1.8em;
+    padding: 15px 25px;
+    border: 1px solid rgb(75, 210, 121);
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 50px;
+}
+
+.hero-section > .left-column > .nav-links12 > .nav-link2 a {
+    background-color: rgb(17,17,17);
+    font-family: "Open Sans", sans-serif;
+    color: white;
+    font-weight: 450;
+    font-size: 1.8em;
+    margin-left: 15px;
+    padding: 15px 25px;
+    border: 1px solid rgb(17,17,17);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* right-column */
+
+.hero-section > .right-column > .text3{
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+    font-size: 1.2em;
+    margin-top: 62px;
+}
+
+.hero-section > .right-column > .text3 > .azul{
+    color: rgb(86,212,252);
+}
+
+.hero-section > .right-column > .web-image {
+    display: flex;
+    justify-content: right;
+    /* margin-top: 65px; */
+    height: 480px;
+    width: 100%;
+    box-shadow: -12px -12px 20px rgba(0,0,0,0.4);
+}

@@ -1,0 +1,69 @@
+.squares{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    background-color: rgb(54,56,63);
+    color:white;
+    margin: -8px;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.1em;
+}
+
+.squares > .square1{
+    border:rgb(103,103,103) 2px solid;
+    padding: 13px;
+    gap:15px;
+}
+
+.squares > .square2{
+    border:rgb(103,103,103)  2px solid;
+    padding: 13px;
+    gap:15px;
+}
+
+.squares > .square3{
+    border:rgb(103,103,103)  2px solid;
+    padding: 13px;
+    gap:15px;
+}
+
+.squares > .square4{
+    border:rgb(103,103,103)  2px solid;
+    padding: 13px;
+    gap:15px;
+}
+
+.square1 > .negrita{
+    font-weight: 900;
+    font-size: 1.3em;
+    letter-spacing: 0.1px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.square2 > .negrita{
+    font-weight: 900;
+    font-size: 1.3em;
+    letter-spacing: 0.1px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.square3 > .negrita{
+    font-weight: 900;
+    font-size: 1.3em;
+    letter-spacing: 0.1px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.square4 > .negrita{
+    font-weight: 900;
+    font-size: 1.3em;
+    letter-spacing: 0.1px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.next{
+    height: 80px;
+    background-color: rgb(25,26,29);
+    margin: 8px -8px;
+
+}
